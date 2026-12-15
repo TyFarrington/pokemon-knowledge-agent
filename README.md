@@ -15,9 +15,13 @@
 **Quick install**
 
 - **Windows:** run `PokebotSetup.exe`. If SmartScreen appears, click **More info**, then **Run anyway**.
-- **macOS (Apple Silicon):** open `Pokebot.dmg` and drag Pokébot to Applications. On first launch, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+- **macOS (Apple Silicon):** open `Pokebot.dmg`, drag Pokébot to Applications and open it once.
+  macOS blocks it, often with no message: the icon bounces, "Verifying…" can last a minute, and
+  then it stops responding. Force-quit it (**⌥⌘Esc**), then go to **System Settings → Privacy &
+  Security**, click **Open Anyway** and then **Open**. See [First launch on macOS](#first-launch-on-macos).
 
-The builds are self-signed (see [Limitations](#limitations)), so both systems warn once.
+The builds are self-signed, not notarized (see [Limitations](#limitations)), so both systems
+block the first launch until you allow it.
 
 Pokébot is a desktop app with one tool-calling LLM agent that answers questions about the 188
 Pokémon of Gen 1 and their evolution families. The Pokémon part is the test bed. The point of the
@@ -98,6 +102,26 @@ finder.
 
 Use the buttons and quick steps at the top of this page. Below, you can check your download
 against its checksum and signature.
+
+### First launch on macOS
+
+Apple only lets an app open without asking if it has been notarized, which needs a paid Apple
+developer account. This build isn't, so on first launch macOS checks it, blocks it and waits for
+you to allow it. On macOS 26 that can look like a hang rather than a warning:
+
+1. Drag Pokébot from `Pokebot.dmg` to **Applications**, then open it from Applications **once**.
+2. Wait. "Verifying…" can take up to a minute while macOS checks with Apple. You may see a
+   "Pokebot Not Opened" message (click **Done**), or nothing at all: the icon bounces, stops,
+   and the app shows as not responding.
+3. If it isn't responding, force-quit it: **⌥⌘Esc**, select Pokebot, **Force Quit**. Don't open
+   it again while it's frozen; macOS just brings back the frozen copy.
+4. Open **System Settings → Privacy & Security** (quit and reopen Settings if it was already
+   open, since it doesn't refresh). Under **Security**, click **Open Anyway** next to Pokebot, enter
+   your password, then click **Open**.
+
+After that it opens normally. Keep a single copy, in Applications: macOS allows each copy
+separately, and a second one (say, still inside the disk image or on the Desktop) can be the one
+that opens.
 
 <details>
 <summary>Verify your download (optional)</summary>
@@ -184,7 +208,9 @@ welcome as issues.
 
 ## Limitations
 
-- **Self-signed, not trusted, not notarized.** Windows and macOS warn on first run.
+- **Self-signed, not trusted, not notarized.** Windows warns on first run. macOS blocks the
+  first launch, sometimes with no message and a frozen app, until you allow it in Privacy &
+  Security ([steps](#first-launch-on-macos)).
 - **The evaluator errs on the side of caution, and still misreads some formatting.** In testing it
   caught every planted false fact (720 of 720, in four answer formats) with no false alarms. On
   real model answers, the mistakes found so far all go the cautious way: it flags a correct
