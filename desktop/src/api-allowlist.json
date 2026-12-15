@@ -1,0 +1,52 @@
+{
+  "_what": "The /api routes the desktop window may call through the app:// proxy (app-protocol.js). Anything else gets a 404 there. Every backend route must appear in exactly one of the two lists; backend/tests/test_desktop_api_allowlist.py enforces it, so a new route forces a decision.",
+  "exposed": [
+    "DELETE /conversations/{conversation_id}",
+    "DELETE /evaluations",
+    "DELETE /evaluator/history",
+    "DELETE /settings/keys/{provider}",
+    "DELETE /settings/lm-studio/servers/{server_id}/key",
+    "GET /agent/tools",
+    "GET /battle/predict",
+    "GET /chat/models",
+    "GET /conversations",
+    "GET /conversations/{conversation_id}",
+    "GET /entities",
+    "GET /evals/cases",
+    "GET /evaluations",
+    "GET /evaluations/trend",
+    "GET /evaluations/{result_id}",
+    "GET /evaluator/settings",
+    "GET /evaluator/status",
+    "GET /graph",
+    "GET /pokemon",
+    "GET /pokemon/{name_or_id}",
+    "GET /pokemon/{name_or_id}/family",
+    "GET /settings",
+    "GET /settings/lm-studio/models",
+    "GET /settings/providers",
+    "GET /settings/providers/{provider}/models",
+    "POST /battle/prepare",
+    "POST /battle/simulate",
+    "POST /chat",
+    "POST /evals/run",
+    "PUT /evaluator/settings",
+    "PUT /settings/keys/{provider}",
+    "PUT /settings/lm-studio/servers",
+    "PUT /settings/lm-studio/servers/{server_id}/key",
+    "PUT /settings/models"
+  ],
+  "not_exposed": [
+    "DELETE /evaluations/aggregates",
+    "GET /graph/neighborhood/{entity}",
+    "GET /health",
+    "GET /health/data",
+    "GET /moves/{name}",
+    "GET /search/semantic"
+  ],
+  "_not_exposed_why": "Not called by the UI. /health and /health/data are checked by the Electron main process directly on the backend's port, never through the proxy.",
+  "static_prefixes": [
+    "GET /media/models/"
+  ],
+  "_static_prefixes_why": "Baked 3D models (app.main mounts StaticFiles there). Only plain file names below the prefix: no further slashes."
+}

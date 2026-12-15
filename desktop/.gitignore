@@ -1,0 +1,5 @@
+# Built by `pnpm stage` from the rest of the repo (Python runtime, backend, reference.db, frontend export)
+/resources/
+# Forge output: packaged app, installers
+/out/
+/node_modules/

@@ -1,0 +1,45 @@
+# Claude
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PokéAPI response cache (ingestion)
+backend/.cache/
+
+# Local SQLite data: reference.db (built by ingestion) and user.db (your chats); parity recordings
+backend/.data/
+backend/.parity/
+
+# Playwright MCP artifacts
+.playwright-mcp/
+
+# Database files, dumps and exports (may contain local chat history): never commit
+*.db
+*.db-wal
+*.db-shm
+*.dump
+*.backup
+*.pgdump
+/exports/

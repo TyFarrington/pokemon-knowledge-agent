@@ -1,0 +1,449 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-void: #070a1a;
+  --color-nebula: #141a42;
+  --color-cyan: #5ce1e6;
+  --color-magenta: #ff5fd2;
+  --color-starlight: #e8ecff;
+  --color-dust: #8a90b8;
+  --font-sans: var(--font-figtree);
+  --font-display: var(--font-chakra);
+  --font-heading: var(--font-chakra);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: dark;
+  /* shadcn tokens mapped to the Holo palette (this app is dark-only). */
+  --background: #070a1a;
+  --foreground: #e8ecff;
+  --card: #10153a;
+  --card-foreground: #e8ecff;
+  --popover: #10143a;
+  --popover-foreground: #e8ecff;
+  --primary: #5ce1e6;
+  --primary-foreground: #070a1a;
+  --secondary: #1a2050;
+  --secondary-foreground: #e8ecff;
+  --muted: #161b45;
+  --muted-foreground: #8a90b8;
+  --accent: #1e2558;
+  --accent-foreground: #e8ecff;
+  --destructive: #ff4d6d;
+  --border: rgba(140, 160, 255, 0.16);
+  --input: rgba(140, 160, 255, 0.2);
+  --ring: #5ce1e6;
+  --chart-1: #5ce1e6;
+  --chart-2: #ff5fd2;
+  --chart-3: #ffd95a;
+  --chart-4: #3ddc97;
+  --chart-5: #8c9eff;
+  --radius: 0.75rem;
+  --sidebar: #0b1030;
+  --sidebar-foreground: #e8ecff;
+  --sidebar-primary: #5ce1e6;
+  --sidebar-primary-foreground: #070a1a;
+  --sidebar-accent: #1e2558;
+  --sidebar-accent-foreground: #e8ecff;
+  --sidebar-border: rgba(140, 160, 255, 0.16);
+  --sidebar-ring: #5ce1e6;
+}
+
+html,
+body {
+  background: var(--color-void);
+  color: var(--color-starlight);
+  font-family: var(--font-figtree), system-ui, sans-serif;
+}
+
+/* Deep space: two faint nebula clouds over a scatter of stars at two scales. */
+.starfield {
+  background-color: var(--color-void);
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(232, 236, 255, 0.55), transparent 60%),
+    radial-gradient(1px 1px at 140px 90px, rgba(232, 236, 255, 0.35), transparent 60%),
+    radial-gradient(1.5px 1.5px at 260px 170px, rgba(92, 225, 230, 0.45), transparent 60%),
+    radial-gradient(1px 1px at 90px 220px, rgba(255, 95, 210, 0.35), transparent 60%),
+    radial-gradient(60% 50% at 78% 18%, rgba(255, 95, 210, 0.09), transparent 70%),
+    radial-gradient(55% 60% at 12% 85%, rgba(92, 225, 230, 0.08), transparent 70%);
+  background-size:
+    300px 260px,
+    300px 260px,
+    300px 260px,
+    300px 260px,
+    100% 100%,
+    100% 100%;
+}
+
+/* Frosted holo glass for floating panels. */
+.glass {
+  background: rgba(20, 26, 66, 0.58);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(140, 160, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 60px -24px rgba(0, 0, 0, 0.7);
+}
+
+.glass-solid {
+  background: rgba(16, 20, 54, 0.96);
+  border: 1px solid rgba(140, 160, 255, 0.18);
+  box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.8);
+}
+
+/* The one orchestrated moment: a single holo-foil sweep when a Pokémon card opens. */
+.holo-foil {
+  overflow: hidden;
+}
+.holo-foil::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(92, 225, 230, 0.32) 42%,
+    rgba(255, 95, 210, 0.3) 50%,
+    rgba(255, 216, 77, 0.22) 58%,
+    transparent 75%
+  );
+  background-size: 260% 100%;
+  background-position: 120% 0;
+  mix-blend-mode: screen;
+  animation: foil-sweep 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s 1 both;
+}
+
+@keyframes foil-sweep {
+  from {
+    background-position: 120% 0;
+    opacity: 1;
+  }
+  to {
+    background-position: -40% 0;
+    opacity: 0;
+  }
+}
+
+.stat-bar {
+  background: linear-gradient(90deg, var(--color-cyan), color-mix(in oklab, var(--color-cyan) 55%, var(--color-magenta)));
+  box-shadow: 0 0 10px -2px var(--color-cyan);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* In the base layer so utilities (e.g. focus-visible:outline-none on a field whose container
+   shows focus instead) can override it. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(138, 144, 184, 0.35) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holo-foil::after {
+    animation: none;
+    opacity: 0;
+  }
+  * {
+    transition-duration: 0ms !important;
+  }
+}
+
+/* Markdown in assistant answers. */
+.prose-holo > * + * {
+  margin-top: 0.75em;
+}
+.prose-holo strong {
+  color: var(--color-starlight);
+  font-weight: 650;
+}
+.prose-holo ul,
+.prose-holo ol {
+  padding-left: 1.25em;
+}
+.prose-holo ul {
+  list-style: disc;
+}
+.prose-holo ol {
+  list-style: decimal;
+}
+.prose-holo li + li {
+  margin-top: 0.25em;
+}
+.prose-holo li::marker {
+  color: var(--color-dust);
+}
+.prose-holo h1,
+.prose-holo h2,
+.prose-holo h3 {
+  font-family: var(--font-chakra), system-ui, sans-serif;
+  font-weight: 650;
+  font-size: 1.05em;
+}
+.prose-holo code {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+.prose-holo table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.prose-holo th,
+.prose-holo td {
+  border-bottom: 1px solid rgba(140, 160, 255, 0.14);
+  padding: 0.4em 0.6em;
+  text-align: left;
+}
+.prose-holo th {
+  color: var(--color-dust);
+  font-weight: 500;
+}
+.prose-holo a {
+  color: var(--color-cyan);
+  text-decoration: underline;
+}
+
+
+/* Battle arenas: crossfade between locations. */
+@keyframes arena-fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* 3D models: <model-viewer>'s own 5px loading bar. The app shows its own "Loading 3D
+   model…" text, and the procedural sway rotates the whole element, so the bar read as a stray,
+   tilted scrollbar on every first render. */
+model-viewer::part(default-progress-bar) {
+  display: none;
+}
+
+/* Desktop app shell. Only the Electron build sets data-shell (layout.tsx), so none of
+   this reaches the web app. The OS title bar is gone: the nav doubles as one, Windows draws its
+   own minimize / maximize / close over its right end (Electron's titleBarOverlay), and the page
+   and the Models & evals panel sit as tiles on a darker chassis. Full screen opens them out edge
+   to edge. */
+[data-shell="desktop"] {
+  --chassis: #04060f;
+  --gutter: 8px;
+  --tile-radius: 14px;
+  --rim: 1;
+  overscroll-behavior: none;
+}
+[data-shell="desktop"][data-window="full"] {
+  --gutter: 0px;
+  --tile-radius: 0px;
+  --rim: 0;
+}
+[data-shell="desktop"] body {
+  background: var(--chassis);
+}
+[data-shell="desktop"] * {
+  overscroll-behavior: contain; /* scrolling into an edge never drags the whole window's content */
+}
+
+/* Title bar: drag the window by the nav; its links and buttons stay clickable. Keep clear of the
+   window buttons Windows draws over the right end (Window Controls Overlay geometry). */
+[data-shell="desktop"] [data-titlebar] {
+  -webkit-app-region: drag;
+  app-region: drag;
+  background: var(--chassis);
+  border-bottom-color: transparent;
+  padding-right: calc(100vw - env(titlebar-area-x, 0px) - env(titlebar-area-width, 100vw) + 0.75rem);
+}
+/* Full screen: Windows hides its buttons (though the overlay still reports itself visible). */
+[data-shell="desktop"][data-window="full"] [data-titlebar] {
+  padding-right: 1.25rem;
+}
+/* macOS: the traffic lights sit at the nav's left end (main.js places them), so the wordmark
+   starts after them. In full screen macOS hides them along with the title bar. */
+[data-shell="desktop"][data-platform="mac"] [data-titlebar] {
+  padding-left: 84px;
+}
+[data-shell="desktop"][data-platform="mac"][data-window="full"] [data-titlebar] {
+  padding-left: 1.25rem;
+}
+[data-shell="desktop"] [data-titlebar] :is(a, button) {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+/* A title bar never wraps. In narrower windows, room goes to Windows' buttons: the wordmark and
+   the panel button's label are hidden visually (screen readers still get them) and the tabs use
+   their short labels. */
+[data-shell="desktop"] [data-titlebar] {
+  white-space: nowrap;
+}
+@media (max-width: 1023.98px) {
+  [data-shell="desktop"] [data-titlebar] > a[href="/"] > span:not(.sr-only),
+  [data-shell="desktop"] [data-titlebar] > button > span:not(.sr-only) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  [data-shell="desktop"] [data-titlebar] nav a > span:nth-child(1) {
+    display: none;
+  }
+  [data-shell="desktop"] [data-titlebar] nav a > span:nth-child(2) {
+    display: inline;
+  }
+}
+
+/* Interface chrome doesn't select like a document; what people read (chat, entries) still does. */
+[data-shell="desktop"] :is([data-titlebar], button, [role="tab"], label, [role="switch"]) {
+  user-select: none;
+}
+
+/* Tiles: each page and the side panel. Depth comes from the darker chassis and a rim of holo
+   light (cyan from the top left, fading to magenta at the bottom right), not from shadows. */
+[data-shell="desktop"] [data-shell-body] {
+  gap: var(--gutter);
+  padding: 0 var(--gutter) var(--gutter);
+  transition: padding 280ms cubic-bezier(0.2, 0.7, 0.2, 1), gap 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[data-shell="desktop"] [data-shell-body] > :not(aside),
+[data-shell="desktop"] #side-panel {
+  border-radius: var(--tile-radius);
+  transition: border-radius 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[data-shell="desktop"] [data-shell-body] > :not(aside) {
+  position: relative;
+  overflow: hidden;
+}
+[data-shell="desktop"] #side-panel {
+  overflow: hidden;
+  border-left-color: transparent;
+}
+[data-shell="desktop"] [data-shell-body] > :not(aside)::after,
+[data-shell="desktop"] #side-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgb(92 225 230 / 0.5),
+    rgb(92 225 230 / 0.06) 32%,
+    rgb(255 95 210 / 0.05) 68%,
+    rgb(255 95 210 / 0.35)
+  );
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: var(--rim);
+  pointer-events: none;
+  transition: opacity 280ms ease-out;
+}
+/* From lg the panel sits in the row beside the page (static): give its rim a box to draw in. */
+@media (min-width: 1024px) {
+  [data-shell="desktop"] #side-panel {
+    position: relative;
+  }
+}
+/* Below lg the panel floats over the page: keep it inside the gutters like a tile. */
+@media (max-width: 1023.98px) {
+  [data-shell="desktop"] #side-panel {
+    top: 0;
+    right: var(--gutter);
+    bottom: var(--gutter);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-shell="desktop"] [data-shell-body],
+  [data-shell="desktop"] [data-shell-body] > *,
+  [data-shell="desktop"] #side-panel,
+  [data-shell="desktop"] #side-panel::after {
+    transition: none;
+  }
+}
+
+/* Graph: the search and lens panel shrinks in smaller windows so the map keeps its room. The
+   arrange buttons beside it read the same --lens-zoom (graph-explorer.tsx). Phones get the
+   panel as a drawer instead, at full size. */
+.lens-scale {
+  --lens-zoom: 1;
+}
+@media (min-width: 768px) and (max-height: 1000px), (min-width: 768px) and (max-width: 1600px) {
+  .lens-scale {
+    --lens-zoom: 0.9;
+  }
+}
+@media (min-width: 768px) and (max-height: 840px), (min-width: 768px) and (max-width: 1280px) {
+  .lens-scale {
+    --lens-zoom: 0.8;
+  }
+}
+@media (min-width: 768px) {
+  #lens-panel {
+    zoom: var(--lens-zoom);
+    max-height: calc((100% - 11rem) / var(--lens-zoom)); /* zoom shrinks this too: undo it */
+  }
+}

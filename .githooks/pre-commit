@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Block commits that would add API keys or env files. Enable once per clone:
+#   git config core.hooksPath .githooks
+# Bypass (only for a verified false positive): git commit --no-verify
+set -euo pipefail
+
+fail=0
+
+# 1. Env files must never be committed (.env.example is the only template allowed).
+while IFS= read -r path; do
+  case "$(basename "$path")" in
+    .env.example) ;;
+    .env | .env.*)
+      echo "pre-commit: refusing to commit env file: $path" >&2
+      fail=1
+      ;;
+  esac
+done < <(git diff --cached --name-only --diff-filter=ACMR)
+
+# 2. Secret-shaped strings in added lines. The test suite's fake keys (sk-ant-test-…) are allowed,
+# judged per match, not per line: a real key on the same line as a test key is still caught.
+# Every file is read as text (--text), so a .gitattributes "-diff" or "binary" line can't hide one,
+# and no file is skipped, this one included (its patterns don't match themselves).
+patterns='sk-ant-[A-Za-z0-9_-]{20,}|sk-proj-[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9]{40,}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|hf_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----'
+hits=$(git diff --cached -U0 --no-color --text --no-ext-diff --no-textconv --diff-filter=ACMR \
+  | grep -E '^\+[^+]' | grep -oE "$patterns" | grep -vE '^sk-ant-test-' || true)
+if [[ -n "$hits" ]]; then
+  echo "pre-commit: this commit adds something that looks like a secret:" >&2
+  # Show only a masked prefix so the secret isn't echoed into terminal scrollback.
+  sed -E 's/^(.{10}).*/  \1…(masked)/' <<<"$hits" >&2
+  echo "Keep keys in the Models & evals panel (OS keychain) or .env, never in tracked files." >&2
+  fail=1
+fi
+
+exit $fail

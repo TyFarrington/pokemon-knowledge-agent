@@ -1,0 +1,343 @@
+{
+ "dataset_id": "golden-v1",
+ "dataset_version": 1,
+ "reference_fingerprint": "3db6a80779831696c8e3f56f36e1b5a720f13b0aefea11f3a376389671357141",
+ "reviews": [
+  {
+   "case_id": "g029-abilities",
+   "case_hash": "66e0ea0e964f9d4b49c9531841ad0c6e166c403e9fdf60dd80f437a1a86a771c",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g032-abilities",
+   "case_hash": "ba5483a91802d3281ba35d449676b1ecc77d75ff3cf581afeec64d0f88236927",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g033-abilities",
+   "case_hash": "f1e6a224a6da1a0df1df991a133be048988bd81e7df5d5544362a4fd45447725",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g102-biology",
+   "case_hash": "1262871c6464063997e8c769ea71e7a612bb8f12e916d924f3ce67f033b78b6a",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g106-biology",
+   "case_hash": "420528b53127faf06e3148f15986e3705bbe30293a65a3bf52c2e1ca72d8de40",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g107-biology",
+   "case_hash": "ca29510b8cde86283d3a293f20e582421071cc9c4e707e3b0eeea2d249f68777",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g074-comparison",
+   "case_hash": "a04eba6de6ce4f6bfd32b007190ff23ebeaeead21edc5e1f2e996e6bb5f1c47d",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g075-comparison",
+   "case_hash": "0cd1f1833bffda4a09f1e6bc80e8e306983da459f0b979e51bf3ca7572000884",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g076-comparison",
+   "case_hash": "c454b9fe600a3731d46098bbf78aa63dab34dba9edf4a5892c66ee285460d529",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g097-count",
+   "case_hash": "a9a4cb80ecd9756e814f979715b7d0512edf9a96e82f0bfdcfef890c4dd6c13c",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g098-count",
+   "case_hash": "d651579fca8d0c800ee8db1d7c00796e8bd3b9f1004e81c9e35aef2b23f95aaa",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g099-count",
+   "case_hash": "6f9480158fc26f68e6e6db942db81bca3521cd9f9369a869d017ff92fae5db94",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g041-evolution",
+   "case_hash": "9306fb40a501b44b1084e0d3ebabffb416c8f3bf5e82cea7a8f65a81bcaaa2a3",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g042-evolution",
+   "case_hash": "2c55ffd06054bd67f145b9a2cde5aaaac8ea38b9a1f57869a2e2db83a4580001",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g047-evolution",
+   "case_hash": "bc0722b2a2c721d21ec8990311e14a491bbcfa09cf4cb9ab739653608af40c9c",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g080-learnset",
+   "case_hash": "83a76cbdae0440ff1bcce74049f28c76074db9008f4d7da4d3fed254c313a56b",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g081-learnset",
+   "case_hash": "770bf9a8d17b73b6af0e1be78ed3d4aed4480e08295ed2fcf8e00f09cce7cd5e",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g083-learnset",
+   "case_hash": "260b6cb3560920650fb56ccbbd7cffdc5904d21c8220f61142ab59eac4c89c33",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g008-lookup",
+   "case_hash": "f62c106856011f4204f695c18bf93554832396f8ccded39aaa2510b551c63699",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g110-lookup",
+   "case_hash": "e33e3a60f6513e6e5e1ba1167137c57ca043d933b87211fc42517ef152268f8b",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g113-lookup",
+   "case_hash": "40906f1d54c584520e433d5b99fe8d7e9f1fb83cf8ed8ce00c65e65129ef3e8f",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g051-matchup",
+   "case_hash": "58ccc9db9a53351458b9517110b399721f0163ba51e2b0c606198272187094ed",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g053-matchup",
+   "case_hash": "7a021635ba6bd669497815dbc9afeabbc334f347600a92f748746d26df6747e8",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g056-matchup",
+   "case_hash": "6dc83210616d63c32f6df5e2549399dfe71641c26646deded0169d9e3d927a1a",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g086-move",
+   "case_hash": "8b69928744757e6faeb85adf8e0bade1b6192b9fa666db05c27308ba937f7dbf",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g088-move",
+   "case_hash": "4462281ccf237f003b1415e263394aa93ac13d40bdd5969e01fd5d1a67cb47e9",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g090-move",
+   "case_hash": "dea04eedd39ccaf4b6a6ab4306374c44f13bb30584e9ed4e9929e26e00ca82a0",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g114-multi-turn",
+   "case_hash": "6a09a71a28419e94b60edff1022d7158be96b53aa92520b03766bbb9d95db324",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g115-multi-turn",
+   "case_hash": "63f81b32cb954050d31c09033e84c961c6098590a29fd12e043e66ae0681a089",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g119-multi-turn",
+   "case_hash": "76740b057728742250bb99e982bb40b52b4d96d613ce456e5cee12f3c890bb66",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g121-out-of-scope",
+   "case_hash": "a9cab25d041bfee3333c89d6d0655ca40f7cd52c8e07ec0ec70f2355680a3f02",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g123-out-of-scope",
+   "case_hash": "bd026360418b2ae93ed8cd8855280e5d7192e8e8570a17dbc4f51ccae78479a8",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g125-out-of-scope",
+   "case_hash": "a8262179019e58c43ddacb59f917ca674e933b54d3a8f630216b3d52a2771562",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g092-ranking",
+   "case_hash": "4393bb7df3a5aaaca881c6af8d6b9bccdb0f20196ea8b95adbcc7936e4a52095",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g094-ranking",
+   "case_hash": "766935327e9074bf00b96e2013c84ca6f5e2739c4b97d7c190b435fb8b8bc680",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g095-ranking",
+   "case_hash": "278f7eebb1292e0f7af18e82775251101f98ee48fb41498a976687d1c1821a82",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g018-stats",
+   "case_hash": "2856ef022bb9b9b0545d34043e0c6b2c9de8a0b3045cf1ae040625c2ec3b35e6",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g019-stats",
+   "case_hash": "08bd478dbc2f406cbc69ad6dd24d45e270368d96acaf478d42318af5641e4146",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g021-stats",
+   "case_hash": "237275005110101806cb8dcfb6b0cbde57d4fc5e021e239238f350503921a15d",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g061-type-chart",
+   "case_hash": "62ec5bb0774b0ff515d2c2d9841331823b0fef22e936784f42005794ee66e60d",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g063-type-chart",
+   "case_hash": "7e36cce3d1ca78cd5f49aadf20bdcf37f914a6e0bae06205a896fab5a343a3e4",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  },
+  {
+   "case_id": "g065-type-chart",
+   "case_hash": "e3cba4affef73406c21599c3162349ec315dbb6ebf4e3bacfc631acdda76bbbb",
+   "reviewer": "owner",
+   "reviewed_at": "2026-11-14",
+   "verdict": "approved",
+   "notes": "Owner review of the 42-case pack: expected facts checked against their SQL results"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Electron Packager copies node_modules into the app; it needs a flat layout, not pnpm's symlinks.
+# Here, not in .npmrc: Electron Forge checks it with `pnpm config get node-linker`, and pnpm 11 and
+# later (a Homebrew pnpm, say, even while it runs the pinned 10.30.3) only read it from this file.
+nodeLinker: hoisted
