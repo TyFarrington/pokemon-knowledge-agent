@@ -5,7 +5,7 @@ const { FusesPlugin } = require("@electron-forge/plugin-fuses");
 const { FuseV1Options, FuseVersion } = require("@electron/fuses");
 
 // Windows signing, opt in: set POKEBOT_SIGN_SHA1 to the thumbprint of a code-signing certificate
-// in your "Personal" certificate store (docs/development/code-signing.md). signtool uses the key
+// in your "Personal" certificate store. signtool uses the key
 // where it lives, so no key file or password is ever on disk or in this repo. Unset: unsigned.
 const signSha1 = process.env.POKEBOT_SIGN_SHA1?.replace(/\s/g, "");
 const windowsSign = signSha1 && {

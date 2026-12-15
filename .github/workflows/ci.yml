@@ -1,6 +1,6 @@
 # Checks every pull request and every push to main, whichever person or coding agent wrote the
 # code. No GPU, no model inference, no model downloads, no credentials, no paid calls.
-# Reproduce locally: docs/development/ci.md.
+# To reproduce locally, run the same commands as each job below.
 name: CI
 
 on:
@@ -102,7 +102,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      # Trust model (docs/development/ci.md): the scanners below come from the TRUSTED commit, the
+      # Trust model: the scanners below come from the TRUSTED commit, the
       # target branch as it was before this change (an immutable SHA), never from the change itself.
       # A pull request can still edit this workflow file; only the owner's review stops that, which
       # is why changes to the files that enforce checks are flagged below. Each scanner runs even if
